@@ -23,9 +23,9 @@
 
 #### Movies I've recently watched
 
+- [Street Fighter, 2026 - ★½](https://letterboxd.com/gabekangas/film/street-fighter-2026/)
 - [Dead of Winter, 2025 - ★★½](https://letterboxd.com/gabekangas/film/dead-of-winter-2025/)
 - [Musk, 2026 - ★★](https://letterboxd.com/gabekangas/film/musk-2026/)
-- [Greenland 2: Migration, 2026 - ★★½](https://letterboxd.com/gabekangas/film/greenland-2-migration/)
 
 #### Contact me
 
